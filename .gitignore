@@ -1,0 +1,9 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.tar.gz
+.sites-local/
+.npm-cache/
+.asset-tools/
+.qa/
