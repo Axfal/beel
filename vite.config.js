@@ -1,4 +1,23 @@
 import { defineConfig } from 'vite';
-import react from '@vitejs/plugin-react';
-import tailwindcss from '@tailwindcss/vite';
-export default defineConfig({plugins:[react(),tailwindcss()],build:{rollupOptions:{output:{manualChunks:{react:['react','react-dom','react-router-dom'],motion:['motion'],animation:['gsap','lenis']}}}}});
+import { resolve } from 'path';
+
+export default defineConfig({
+  build: {
+    rollupOptions: {
+      input: {
+        main: resolve(__dirname, 'index.html'),
+        services: resolve(__dirname, 'services.html'),
+        service: resolve(__dirname, 'service.html'),
+        about: resolve(__dirname, 'about.html'),
+        portfolio: resolve(__dirname, 'portfolio.html'),
+        project: resolve(__dirname, 'project.html'),
+        discussProject: resolve(__dirname, 'discuss-project.html'),
+        contact: resolve(__dirname, 'contact.html'),
+        technologies: resolve(__dirname, 'technologies.html'),
+        careers: resolve(__dirname, 'careers.html'),
+        privacy: resolve(__dirname, 'privacy.html'),
+        terms: resolve(__dirname, 'terms.html')
+      }
+    }
+  }
+});

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F9ECE0" />
+  <meta name="description" content="Discuss Your Project — Configure your engineering brief with beel." />
+  <link rel="icon" type="image/png" href="/beel-logo.png" />
+  <link rel="stylesheet" href="css/cogent-theme.css" />
+  <title>Discuss Project — beel</title>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero" data-bg="cream">
+      <div class="wrap">
+        <span class="eyebrow">Project Configurator // Engineering Brief</span>
+        <h1>Discuss your project. <span class="it ul">Scope with clarity.</span></h1>
+        <p class="lead">Select your required capabilities, engagement scope, timeline, and budget range. Our solutions architects respond within 4 hours.</p>
+      </div>
+    </section>
+
+    <section class="section" data-bg="cream2">
+      <div class="wrap">
+        <form id="discuss-form" class="form-card" novalidate>
+          <input type="hidden" name="services" id="input-services" value="Custom Software" />
+          <input type="hidden" name="scope" id="input-scope" value="MVP from Scratch" />
+          <input type="hidden" name="timeline" id="input-timeline" value="Standard Sprint (2-3 months)" />
+          <input type="hidden" name="budget" id="input-budget" value="$15k - $30k" />
+
+          <span class="eyebrow">01. Select Capabilities (Multi-select)</span>
+          <div class="choice-grid" style="margin-top:18px;margin-bottom:36px;" data-choice-group="true" data-multi="true" data-target="input-services">
+            <button type="button" class="choice-pill selected" data-val="Custom Software"><strong>Custom Software</strong><small>Bespoke enterprise software &amp; distributed backends</small></button>
+            <button type="button" class="choice-pill" data-val="Artificial Intelligence"><strong>Artificial Intelligence</strong><small>LLM agents, predictive pipelines &amp; neural models</small></button>
+            <button type="button" class="choice-pill" data-val="Cloud & DevOps"><strong>Cloud &amp; DevOps</strong><small>Kubernetes, multi-cloud &amp; 99.99% uptime infra</small></button>
+            <button type="button" class="choice-pill" data-val="Intelligent Automation"><strong>Intelligent Automation</strong><small>Process automation &amp; seamless system sync</small></button>
+            <button type="button" class="choice-pill" data-val="Modern Web App"><strong>Modern Web App</strong><small>High-performance web platforms</small></button>
+            <button type="button" class="choice-pill" data-val="Mobile App (iOS/Android)"><strong>Mobile App (iOS/Android)</strong><small>Fluid Flutter &amp; native mobile applications</small></button>
+            <button type="button" class="choice-pill" data-val="Enterprise Systems"><strong>Enterprise Systems</strong><small>Mission-critical ERP, POS &amp; secure ledgers</small></button>
+          </div>
+
+          <span class="eyebrow">02. Engagement Scope</span>
+          <div class="choice-grid" style="margin-top:18px;margin-bottom:36px;" data-choice-group="true" data-multi="false" data-target="input-scope">
+            <button type="button" class="choice-pill selected" data-val="MVP from Scratch"><strong>MVP from Scratch</strong></button>
+            <button type="button" class="choice-pill" data-val="Platform Re-architecture"><strong>Platform Re-architecture</strong></button>
+            <button type="button" class="choice-pill" data-val="AI / LLM Integration"><strong>AI / LLM Integration</strong></button>
+            <button type="button" class="choice-pill" data-val="High-Scale Cloud Migration"><strong>High-Scale Cloud Migration</strong></button>
+            <button type="button" class="choice-pill" data-val="Dedicated Engineering Squad"><strong>Dedicated Engineering Squad</strong></button>
+            <button type="button" class="choice-pill" data-val="Performance & Security Audit"><strong>Performance &amp; Security Audit</strong></button>
+          </div>
+
+          <span class="eyebrow">03. Timeline &amp; Budget</span>
+          <div class="choice-grid" style="margin-top:18px;margin-bottom:20px;" data-choice-group="true" data-multi="false" data-target="input-timeline">
+            <button type="button" class="choice-pill" data-val="Fast-track (< 4 weeks)"><strong>Fast-track (&lt; 4 weeks)</strong></button>
+            <button type="button" class="choice-pill selected" data-val="Standard Sprint (2-3 months)"><strong>Standard Sprint (2-3 months)</strong></button>
+            <button type="button" class="choice-pill" data-val="Enterprise Roadmap (4-6 months)"><strong>Enterprise Roadmap (4-6 months)</strong></button>
+            <button type="button" class="choice-pill" data-val="Long-term Dedicated Partnership"><strong>Long-term Partnership</strong></button>
+          </div>
+          <div class="choice-grid" style="margin-bottom:36px;" data-choice-group="true" data-multi="false" data-target="input-budget">
+            <button type="button" class="choice-pill" data-val="$5k - $15k"><strong>$5k - $15k</strong></button>
+            <button type="button" class="choice-pill selected" data-val="$15k - $30k"><strong>$15k - $30k</strong></button>
+            <button type="button" class="choice-pill" data-val="$30k - $60k"><strong>$30k - $60k</strong></button>
+            <button type="button" class="choice-pill" data-val="$60k+"><strong>$60k+</strong></button>
+          </div>
+
+          <span class="eyebrow">04. Your Details</span>
+          <div class="form-grid" style="margin-top:18px;">
+            <div class="field">
+              <label for="dp-name">Full Name *</label>
+              <input id="dp-name" name="name" type="text" required placeholder="Your name" />
+            </div>
+            <div class="field">
+              <label for="dp-email">Work Email *</label>
+              <input id="dp-email" name="email" type="email" required placeholder="you@company.com" />
+            </div>
+            <div class="field">
+              <label for="dp-company">Company / Organization</label>
+              <input id="dp-company" name="company" type="text" placeholder="Company name" />
+            </div>
+            <div class="field">
+              <label for="dp-phone">Phone / WhatsApp</label>
+              <input id="dp-phone" name="phone" type="tel" placeholder="+92 310 7855785" />
+            </div>
+            <div class="field full">
+              <label for="dp-desc">Project Vision &amp; Key Requirements *</label>
+              <textarea id="dp-desc" name="description" rows="4" required placeholder="Describe your goals, target users, and technical requirements..."></textarea>
+            </div>
+          </div>
+
+          <div style="margin-top:28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;">
+            <button type="submit" class="pill pill-navy">
+              <span>Submit Engineering Brief</span>
+              <span class="ar">→</span>
+            </button>
+            <span style="font-family:var(--serif);font-size:15px;color:var(--ink-2);">Mutual NDA available upon request · Response &lt; 4 hours</span>
+          </div>
+          <div id="discuss-status" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

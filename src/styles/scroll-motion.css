@@ -1,7 +1,0 @@
-.scroll-reveal { transform-origin: center center; }
-.process-section .section-heading { position: static; }
-/* Keyboard users can always read and interact with the focused block. */
-.scroll-reveal:focus-within { opacity: 1 !important; transform: none !important; }
-@media (prefers-reduced-motion: reduce) {
-  .scroll-reveal { opacity: 1 !important; transform: none !important; }
-}

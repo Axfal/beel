@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F9ECE0" />
+  <meta name="description" content="Contact beel — Speak directly with our software architects." />
+  <link rel="icon" type="image/png" href="/beel-logo.png" />
+  <link rel="stylesheet" href="css/cogent-theme.css" />
+  <title>Contact — beel</title>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero" data-bg="cream">
+      <div class="wrap">
+        <span class="eyebrow">Direct Engagement // Contact</span>
+        <h1>Start your engineering journey. <span class="it ul">Speak to an architect.</span></h1>
+        <p class="lead">Tell us what you're thinking. Whether an enterprise AI platform, cloud architecture overhaul, or bespoke mobile app, our senior technical team responds within 4 hours.</p>
+      </div>
+    </section>
+
+    <section class="section" data-bg="cream2">
+      <div class="wrap split-grid" style="align-items:start;">
+        <div>
+          <span class="eyebrow">Direct Architect Access</span>
+          <h2 style="margin-top:16px;font-size:clamp(32px,3.8vw,54px);line-height:0.98;">
+            Your vision.<br />
+            <span class="it">Let's engineer it together.</span>
+          </h2>
+          <p style="margin-top:18px;font-size:16px;line-height:1.6;color:var(--ink-2);">
+            A clear brief is the foundation of high-velocity delivery. Share your goals, technology constraints, and milestones directly with our solutions architects.
+          </p>
+
+          <div class="fit" style="grid-template-columns:1fr;margin-top:32px;">
+            <div class="yes">
+              <span class="label">Direct Channels</span>
+              <ul>
+                <li><strong>Email:</strong> <a href="mailto:anfal.dev.12@gmail.com" class="tlink">anfal.dev.12@gmail.com</a></li>
+                <li><strong>WhatsApp / Call:</strong> <a href="https://wa.me/923107855785" target="_blank" rel="noopener" class="tlink">+92 310 7855785</a></li>
+                <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/company/145048993/" target="_blank" rel="noopener" class="tlink">beel ↗</a></li>
+                <li><strong>Location:</strong> Lahore, Pakistan (Global Delivery)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <form id="contact-form" class="form-card" novalidate>
+          <input type="text" name="website" style="display:none;" tabindex="-1" autocomplete="off" />
+          <div class="form-grid">
+            <div class="field">
+              <label for="c-name">Full Name *</label>
+              <input id="c-name" name="name" type="text" required placeholder="Your name" />
+            </div>
+            <div class="field">
+              <label for="c-email">Email Address *</label>
+              <input id="c-email" name="email" type="email" required placeholder="you@company.com" />
+            </div>
+            <div class="field">
+              <label for="c-service">Primary Service *</label>
+              <select id="c-service" name="service" required>
+                <option value="">Select a service...</option>
+                <option value="Custom Software">Custom Software</option>
+                <option value="Artificial Intelligence">Artificial Intelligence</option>
+                <option value="Cloud Infrastructure">Cloud Infrastructure</option>
+                <option value="Intelligent Automation">Intelligent Automation</option>
+                <option value="Modern Web Applications">Modern Web Applications</option>
+                <option value="Mobile App Development">Mobile App Development</option>
+                <option value="Enterprise Systems">Enterprise Systems</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="c-budget">Estimated Budget *</label>
+              <select id="c-budget" name="budget" required>
+                <option value="">Select budget...</option>
+                <option value="$5k - $15k">$5k - $15k</option>
+                <option value="$15k - $30k">$15k - $30k</option>
+                <option value="$30k - $60k">$30k - $60k</option>
+                <option value="$60k+">$60k+</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="c-desc">Project Details *</label>
+              <textarea id="c-desc" name="description" rows="4" required placeholder="Tell us about your project, timeline, and goals (min 20 characters)..."></textarea>
+            </div>
+          </div>
+          <div style="margin-top:24px;">
+            <button type="submit" class="pill pill-navy">
+              <span>Send Message</span>
+              <span class="ar">→</span>
+            </button>
+          </div>
+          <div id="contact-status" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" data-bg="cream">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-head-copy">
+            <span class="eyebrow">Frequent Questions</span>
+            <h2>Everything you need to know <span class="it">before we build.</span></h2>
+          </div>
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
