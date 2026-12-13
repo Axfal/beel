@@ -1,14 +1,21 @@
 {
-  "name": "beel-officials",
-  "version": "2.0.0",
+  "name": "beel",
+  "version": "3.0.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite --host 127.0.0.1",
-    "build": "vite build",
-    "preview": "vite preview --host 127.0.0.1"
+    "dev": "next dev -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start",
+    "db:seed": "node scripts/seed-db.mjs"
   },
-  "devDependencies": {
-    "vite": "^7.0.0"
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "pg": "^8.13.1"
   }
 }

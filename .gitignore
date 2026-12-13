@@ -1,5 +1,10 @@
 node_modules/
+.next/
+.next-prod/
+out/
 dist/
+.env
+.env*.local
 test-results/
 playwright-report/
 *.tar.gz
