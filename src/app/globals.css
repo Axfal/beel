@@ -2118,24 +2118,36 @@ footer {
 
 @media (max-width: 720px) {
   .hero-dark {
-    min-height: auto;
-    padding: 94px 0 28px;
+    min-height: 100vh;
+    min-height: 100svh;
+    min-height: 100dvh;
+    padding: 84px 0 20px;
+    justify-content: space-between;
+  }
+  .hero-dark-wrap {
+    margin: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
   .hero-kicker {
     font-size: 10px;
     letter-spacing: 0.08em;
   }
   .hero-dark .hero-title {
-    font-size: clamp(34px, 9.5vw, 48px);
-    margin-top: 12px;
+    font-size: clamp(36px, 10vw, 50px);
+    margin-top: 14px;
   }
   .hero-dark .hero-sub {
-    font-size: 15px;
-    line-height: 1.55;
+    font-size: 15.5px;
+    line-height: 1.58;
+    margin-top: 16px;
   }
   .hero-domains {
     font-size: 11px;
     line-height: 1.5;
+    margin-top: 14px;
   }
   .hero-dark .hero-actions {
     display: flex;
@@ -2175,7 +2187,7 @@ footer {
   .hero-scroll-cue { display: none; }
   .hero-bottom-bar {
     justify-content: flex-end;
-    padding-top: 14px;
+    padding-top: 12px;
   }
 }
 
@@ -2337,7 +2349,10 @@ body {
   }
 
   .hero-dark {
-    padding: 88px 0 24px;
+    min-height: 100vh;
+    min-height: 100svh;
+    min-height: 100dvh;
+    padding: 86px 0 22px;
   }
 
   .hero-dark .hero-title {
