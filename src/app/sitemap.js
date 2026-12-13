@@ -1,7 +1,7 @@
 import { seedServices, seedProjects } from '@/lib/seed-data';
 
 export default function sitemap() {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://beel.co';
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://the-beel.vercel.app';
   const now = new Date();
 
   const staticRoutes = [

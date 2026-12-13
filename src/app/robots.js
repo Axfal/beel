@@ -1,5 +1,5 @@
 export default function robots() {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://beel.co';
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://the-beel.vercel.app';
   return {
     rules: [
       {
